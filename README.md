@@ -9,6 +9,10 @@
 
 The Next Gen campaign gains a new lighting and particle pass. Try the F2000 with two hands. Bring the left hand under the foregrip and squeeze Grip to engage. Release it to return to one-handed control.
 
+[![PC launcher preview from 1.4.0. Download 1.5.0 above for the lighting update.](assets/launcher.png)](assets/launcher.png)
+
+*PC launcher preview from 1.4.0. Download 1.5.0 above for the lighting update.*
+
 ### Getting started
 
 Use the **GOG PC single-player edition**. Open the portable launcher and select `SplinterCell4.exe` or `SCDALauncher.exe` if needed. A 32-bit OpenXR runtime must be available.
